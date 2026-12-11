@@ -1,9 +1,5 @@
 # Kelompok 5 — CRC Express
-## Komunikasi Data dan Jaringan Komputer (B)
-
-CRC Express adalah website pembelajaran interaktif tentang **Cyclic Redundancy Check (CRC)**. Website ini menggabungkan simulasi 3D dengan sudut pandang orang pertama, penjelasan konsep, kalkulator pembagian XOR, serta kuis mandiri dan live.
-
-**[Buka Website CRC Express](https://kelompok5crc.vercel.app/)**
+### Komunikasi Data dan Jaringan Komputer (B)
 
 CRC Express adalah website pembelajaran interaktif tentang **Cyclic Redundancy Check (CRC)**. Website ini menggabungkan simulasi 3D dengan sudut pandang orang pertama, penjelasan konsep, kalkulator pembagian XOR, serta kuis mandiri dan live.
 
