@@ -1,0 +1,8 @@
+{
+  "name": "kelompok5crc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@vercel/blob": "^2.3.0" },
+  "scripts": { "test": "node --test tests/*.test.mjs" }
+}
