@@ -1,6 +1,6 @@
 # kelompok5CRC — CRC Express
 
-Simulasi 3D first-person untuk belajar Cyclic Redundancy Check. Halaman game membuka pilihan **Mulai terpandu** dan **Eksperimen bebas**.
+[Simulasi 3D first-person untuk belajar Cyclic Redundancy Check. Halaman game membuka pilihan **Mulai terpandu** dan **Eksperimen bebas**.](https://kelompok5crc.vercel.app/)
 
 ## Panduan satu pengiriman
 
